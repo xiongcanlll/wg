@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@android:drawable/sym_def_app_icon"
+        android:label="NetworkHook Module"
+        android:theme="@android:style/Theme.DeviceDefault">
+
+        <!-- LSPosed 模块标识（兼容EdXposed/原生Xposed） -->
+        <meta-data
+            android:name="xposedmodule"
+            android:value="true" />
+
+        <!-- 模块描述 -->
+        <meta-data
+            android:name="xposeddescription"
+            android:value="网络请求监控模块 - LSPosed框架 - 用于学习和安全研究" />
+
+        <!-- 最低 Xposed API 版本 (82 = Android 8.1+) -->
+        <meta-data
+            android:name="xposedminversion"
+            android:value="82" />
+
+        <!-- LSPosed 作用域模式（推荐配置） -->
+        <meta-data
+            android:name="xposedscope"
+            android:resource="@array/xposed_scope" />
+
+        <!-- LSPosed 特有：共享用户ID（可选，用于访问目标应用数据） -->
+        <!--
+        <meta-data
+            android:name="xposedsharedprefs"
+            android:value="true" />
+        -->
+
+    </application>
+
+</manifest>

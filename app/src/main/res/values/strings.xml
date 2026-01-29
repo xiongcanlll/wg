@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NetworkHook Module</string>
+
+    <!-- 作用域：指定要Hook的应用包名 -->
+    <string-array name="xposed_scope">
+        <!-- 添加你要监控的应用包名，例如： -->
+        <!-- <item>com.example.targetapp</item> -->
+        <!-- 如果留空，则Hook所有应用（不推荐，影响性能） -->
+    </string-array>
+</resources>
